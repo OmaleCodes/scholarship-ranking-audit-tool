@@ -1,0 +1,659 @@
+Applicant A154 - Obi Hassan
+Rank 1 of 401 | Total score 91.76 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.47 (range 0-5)                      89.4% x 40 = 35.76
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 200 (range 0-200)          100.0% x 15 = 15.00
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 6 (range 0-10)            60.0% x 10 =  6.00
+
+Biggest contribution : academic (35.76 points)
+Most points lost     : academic (4.24 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A087 - Rita Okafor
+Rank 2 of 401 | Total score 89.28 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.21 (range 0-5)                      84.2% x 40 = 33.68
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 168 (range 0-200)           84.0% x 15 = 12.60
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 10 (range 0-10)          100.0% x 10 = 10.00
+
+Biggest contribution : academic (33.68 points)
+Most points lost     : academic (6.32 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A232 - Ngozi Nwosu
+Rank 3 of 401 | Total score 88.47 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.39 (range 0-5)                      87.8% x 40 = 35.12
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 178 (range 0-200)           89.0% x 15 = 13.35
+  essay               essay_score = 5 (range 0-10)                50.0% x 10 =  5.00
+  interview           interview_score = 10 (range 0-10)          100.0% x 10 = 10.00
+
+Biggest contribution : academic (35.12 points)
+Most points lost     : essay (5.00 of 10)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A337 - Vera Musa
+Rank 4 of 401 | Total score 88.30 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.6 (range 0-5)                       92.0% x 40 = 36.80
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 180 (range 0-200)           90.0% x 15 = 13.50
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (36.80 points)
+Most points lost     : interview (5.00 of 10)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A146 - Chidi Salami
+Rank 5 of 401 | Total score 86.17 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.44 (range 0-5)                      68.8% x 40 = 27.52
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 182 (range 0-200)           91.0% x 15 = 13.65
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 10 (range 0-10)          100.0% x 10 = 10.00
+
+Biggest contribution : academic (27.52 points)
+Most points lost     : academic (12.48 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A072 - Jide Danjuma
+Rank 6 of 401 | Total score 85.96 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.57 (range 0-5)                      91.4% x 40 = 36.56
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 152 (range 0-200)           76.0% x 15 = 11.40
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (36.56 points)
+Most points lost     : interview (5.00 of 10)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A266 - Rita Yakubu
+Rank 7 of 401 | Total score 85.87 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.18 (range 0-5)                      83.6% x 40 = 33.44
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 179 (range 0-200)           89.5% x 15 = 13.43
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 8 (range 0-10)            80.0% x 10 =  8.00
+
+Biggest contribution : academic (33.44 points)
+Most points lost     : academic (6.56 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A247 - Bola Chukwu
+Rank 8 of 401 | Total score 85.83 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.16 (range 0-5)                      83.2% x 40 = 33.28
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 194 (range 0-200)           97.0% x 15 = 14.55
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 3 (range 0-10)            30.0% x 10 =  3.00
+
+Biggest contribution : academic (33.28 points)
+Most points lost     : interview (7.00 of 10)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A273 - Funmi Falola
+Rank 9 of 401 | Total score 85.80 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.09 (range 0-5)                      81.8% x 40 = 32.72
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 161 (range 0-200)           80.5% x 15 = 12.08
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 10 (range 0-10)          100.0% x 10 = 10.00
+
+Biggest contribution : academic (32.72 points)
+Most points lost     : academic (7.28 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A102 - Jide Taiwo
+Rank 10 of 401 | Total score 85.56 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.58 (range 0-5)                      91.6% x 40 = 36.64
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 119 (range 0-200)           59.5% x 15 =  8.92
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 7 (range 0-10)            70.0% x 10 =  7.00
+
+Biggest contribution : academic (36.64 points)
+Most points lost     : community_service (6.08 of 15)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A101 - Hauwa Peters
+Rank 11 of 401 | Total score 85.05 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 5 (range 0-5)                        100.0% x 40 = 40.00
+  financial_need      household_income_band = middle              60.0% x 25 = 15.00
+  community_service   service_hours = 174 (range 0-200)           87.0% x 15 = 13.05
+  essay               essay_score = 7 (range 0-10)                70.0% x 10 =  7.00
+  interview           interview_score = 10 (range 0-10)          100.0% x 10 = 10.00
+
+Biggest contribution : academic (40.00 points)
+Most points lost     : financial_need (10.00 of 25)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A086 - Rita Bello
+Rank 12 of 401 | Total score 85.03 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.81 (range 0-5)                      76.2% x 40 = 30.48
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 194 (range 0-200)           97.0% x 15 = 14.55
+  essay               essay_score = 7 (range 0-10)                70.0% x 10 =  7.00
+  interview           interview_score = 8 (range 0-10)            80.0% x 10 =  8.00
+
+Biggest contribution : academic (30.48 points)
+Most points lost     : academic (9.52 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A174 - Obi Bello
+Rank 13 of 401 | Total score 85.01 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.88 (range 0-5)                      77.6% x 40 = 31.04
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 173 (range 0-200)           86.5% x 15 = 12.97
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 8 (range 0-10)            80.0% x 10 =  8.00
+
+Biggest contribution : academic (31.04 points)
+Most points lost     : academic (8.96 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A347 - Jide Johnson
+Rank 14 of 401 | Total score 84.99 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.54 (range 0-5)                      70.8% x 40 = 28.32
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 169 (range 0-200)           84.5% x 15 = 12.67
+  essay               essay_score = 9 (range 0-10)                90.0% x 10 =  9.00
+  interview           interview_score = 10 (range 0-10)          100.0% x 10 = 10.00
+
+Biggest contribution : academic (28.32 points)
+Most points lost     : academic (11.68 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A217 - Jide Danjuma
+Rank 15 of 401 | Total score 84.98 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.15 (range 0-5)                      83.0% x 40 = 33.20
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 197 (range 0-200)           98.5% x 15 = 14.78
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 6 (range 0-10)            60.0% x 10 =  6.00
+
+Biggest contribution : academic (33.20 points)
+Most points lost     : academic (6.80 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A231 - Funmi Nwosu
+Rank 16 of 401 | Total score 84.82 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.59 (range 0-5)                      71.8% x 40 = 28.72
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 188 (range 0-200)           94.0% x 15 = 14.10
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 9 (range 0-10)            90.0% x 10 =  9.00
+
+Biggest contribution : academic (28.72 points)
+Most points lost     : academic (11.28 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A225 - Rita Eze
+Rank 17 of 401 | Total score 84.79 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.14 (range 0-5)                      82.8% x 40 = 33.12
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 169 (range 0-200)           84.5% x 15 = 12.67
+  essay               essay_score = 9 (range 0-10)                90.0% x 10 =  9.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (33.12 points)
+Most points lost     : academic (6.88 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A342 - Dayo Adeyemi
+Rank 18 of 401 | Total score 83.88 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 5 (range 0-5)                        100.0% x 40 = 40.00
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 65 (range 0-200)            32.5% x 15 =  4.88
+  essay               essay_score = 9 (range 0-10)                90.0% x 10 =  9.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (40.00 points)
+Most points lost     : community_service (10.12 of 15)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A161 - Jide Hassan
+Rank 19 of 401 | Total score 83.65 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.6 (range 0-5)                       72.0% x 40 = 28.80
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 198 (range 0-200)           99.0% x 15 = 14.85
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 9 (range 0-10)            90.0% x 10 =  9.00
+
+Biggest contribution : academic (28.80 points)
+Most points lost     : academic (11.20 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A223 - Bola Chukwu
+Rank 20 of 401 | Total score 82.87 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.19 (range 0-5)                      83.8% x 40 = 33.52
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 138 (range 0-200)           69.0% x 15 = 10.35
+  essay               essay_score = 9 (range 0-10)                90.0% x 10 =  9.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (33.52 points)
+Most points lost     : academic (6.48 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A172 - Funmi Okafor
+Rank 21 of 401 | Total score 82.66 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.06 (range 0-5)                      81.2% x 40 = 32.48
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 109 (range 0-200)           54.5% x 15 =  8.18
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 9 (range 0-10)            90.0% x 10 =  9.00
+
+Biggest contribution : academic (32.48 points)
+Most points lost     : academic (7.52 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A213 - Uche Ibrahim
+Rank 22 of 401 | Total score 82.61 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.23 (range 0-5)                      84.6% x 40 = 33.84
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 117 (range 0-200)           58.5% x 15 =  8.77
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 7 (range 0-10)            70.0% x 10 =  7.00
+
+Biggest contribution : academic (33.84 points)
+Most points lost     : community_service (6.23 of 15)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A203 - Lola Ibrahim
+Rank 23 of 401 | Total score 82.50 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.26 (range 0-5)                      85.2% x 40 = 34.08
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 139 (range 0-200)           69.5% x 15 = 10.42
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 7 (range 0-10)            70.0% x 10 =  7.00
+
+Biggest contribution : academic (34.08 points)
+Most points lost     : academic (5.92 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A301 - Ada Lawal
+Rank 24 of 401 | Total score 82.04 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.74 (range 0-5)                      74.8% x 40 = 29.92
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 135 (range 0-200)           67.5% x 15 = 10.12
+  essay               essay_score = 9 (range 0-10)                90.0% x 10 =  9.00
+  interview           interview_score = 8 (range 0-10)            80.0% x 10 =  8.00
+
+Biggest contribution : academic (29.92 points)
+Most points lost     : academic (10.08 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A383 - Qudus Yakubu
+Rank 25 of 401 | Total score 81.95 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 5 (range 0-5)                        100.0% x 40 = 40.00
+  financial_need      household_income_band = middle              60.0% x 25 = 15.00
+  community_service   service_hours = 186 (range 0-200)           93.0% x 15 = 13.95
+  essay               essay_score = 5 (range 0-10)                50.0% x 10 =  5.00
+  interview           interview_score = 8 (range 0-10)            80.0% x 10 =  8.00
+
+Biggest contribution : academic (40.00 points)
+Most points lost     : financial_need (10.00 of 25)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A078 - Chidi Falola
+Rank 26 of 401 | Total score 81.87 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.4 (range 0-5)                       88.0% x 40 = 35.20
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 169 (range 0-200)           84.5% x 15 = 12.67
+  essay               essay_score = 4 (range 0-10)                40.0% x 10 =  4.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (35.20 points)
+Most points lost     : essay (6.00 of 10)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A195 - Rita Ibrahim
+Rank 27 of 401 | Total score 81.18 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.57 (range 0-5)                      71.4% x 40 = 28.56
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 195 (range 0-200)           97.5% x 15 = 14.62
+  essay               essay_score = 4 (range 0-10)                40.0% x 10 =  4.00
+  interview           interview_score = 9 (range 0-10)            90.0% x 10 =  9.00
+
+Biggest contribution : academic (28.56 points)
+Most points lost     : academic (11.44 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A395 - Musa Musa
+Rank 28 of 401 | Total score 81.07 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.54 (range 0-5)                      90.8% x 40 = 36.32
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 10 (range 0-200)             5.0% x 15 =  0.75
+  essay               essay_score = 9 (range 0-10)                90.0% x 10 =  9.00
+  interview           interview_score = 10 (range 0-10)          100.0% x 10 = 10.00
+
+Biggest contribution : academic (36.32 points)
+Most points lost     : community_service (14.25 of 15)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A327 - Yemi Musa
+Rank 29 of 401 | Total score 81.01 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.22 (range 0-5)                      84.4% x 40 = 33.76
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 110 (range 0-200)           55.0% x 15 =  8.25
+  essay               essay_score = 9 (range 0-10)                90.0% x 10 =  9.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (33.76 points)
+Most points lost     : community_service (6.75 of 15)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A308 - Ada Kalu
+Rank 30 of 401 | Total score 80.86 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.76 (range 0-5)                      75.2% x 40 = 30.08
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 197 (range 0-200)           98.5% x 15 = 14.78
+  essay               essay_score = 4 (range 0-10)                40.0% x 10 =  4.00
+  interview           interview_score = 7 (range 0-10)            70.0% x 10 =  7.00
+
+Biggest contribution : academic (30.08 points)
+Most points lost     : academic (9.92 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A070 - Yemi Taiwo
+Rank 31 of 401 | Total score 80.18 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.76 (range 0-5)                      75.2% x 40 = 30.08
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 108 (range 0-200)           54.0% x 15 =  8.10
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 7 (range 0-10)            70.0% x 10 =  7.00
+
+Biggest contribution : academic (30.08 points)
+Most points lost     : academic (9.92 of 40)
+Tie handling         : Shares its total score with 1 other applicant(s); ordered by tie-breakers (academic > financial_need > essay)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A065 - Rita Peters
+Rank 32 of 401 | Total score 80.18 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.55 (range 0-5)                      71.0% x 40 = 28.40
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 157 (range 0-200)           78.5% x 15 = 11.78
+  essay               essay_score = 7 (range 0-10)                70.0% x 10 =  7.00
+  interview           interview_score = 8 (range 0-10)            80.0% x 10 =  8.00
+
+Biggest contribution : academic (28.40 points)
+Most points lost     : academic (11.60 of 40)
+Tie handling         : Shares its total score with 1 other applicant(s); ordered by tie-breakers (academic > financial_need > essay)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A085 - Dayo Falola
+Rank 33 of 401 | Total score 80.02 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.15 (range 0-5)                      63.0% x 40 = 25.20
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 171 (range 0-200)           85.5% x 15 = 12.82
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 7 (range 0-10)            70.0% x 10 =  7.00
+
+Biggest contribution : academic (25.20 points)
+Most points lost     : academic (14.80 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A264 - Chidi Nwosu
+Rank 34 of 401 | Total score 79.68 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.55 (range 0-5)                      71.0% x 40 = 28.40
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 177 (range 0-200)           88.5% x 15 = 13.28
+  essay               essay_score = 7 (range 0-10)                70.0% x 10 =  7.00
+  interview           interview_score = 6 (range 0-10)            60.0% x 10 =  6.00
+
+Biggest contribution : academic (28.40 points)
+Most points lost     : academic (11.60 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A239 - Sade Umar
+Rank 35 of 401 | Total score 79.65 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.76 (range 0-5)                      75.2% x 40 = 30.08
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 141 (range 0-200)           70.5% x 15 = 10.57
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 8 (range 0-10)            80.0% x 10 =  8.00
+
+Biggest contribution : academic (30.08 points)
+Most points lost     : academic (9.92 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A080 - Sade Garba
+Rank 36 of 401 | Total score 79.44 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.93 (range 0-5)                      78.6% x 40 = 31.44
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 160 (range 0-200)           80.0% x 15 = 12.00
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 5 (range 0-10)            50.0% x 10 =  5.00
+
+Biggest contribution : academic (31.44 points)
+Most points lost     : academic (8.56 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A218 - Obi Yakubu
+Rank 37 of 401 | Total score 79.21 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 4.41 (range 0-5)                      88.2% x 40 = 35.28
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 39 (range 0-200)            19.5% x 15 =  2.93
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 6 (range 0-10)            60.0% x 10 =  6.00
+
+Biggest contribution : academic (35.28 points)
+Most points lost     : community_service (12.07 of 15)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A256 - Qudus Nwosu
+Rank 38 of 401 | Total score 79.17 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.94 (range 0-5)                      78.8% x 40 = 31.52
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 142 (range 0-200)           71.0% x 15 = 10.65
+  essay               essay_score = 8 (range 0-10)                80.0% x 10 =  8.00
+  interview           interview_score = 4 (range 0-10)            40.0% x 10 =  4.00
+
+Biggest contribution : academic (31.52 points)
+Most points lost     : academic (8.48 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A207 - Wale Ibrahim
+Rank 39 of 401 | Total score 79.16 / 100 | Status: AWARDED
+
+How the score was built:
+  academic            gpa = 3.93 (range 0-5)                      78.6% x 40 = 31.44
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 143 (range 0-200)           71.5% x 15 = 10.72
+  essay               essay_score = 6 (range 0-10)                60.0% x 10 =  6.00
+  interview           interview_score = 6 (range 0-10)            60.0% x 10 =  6.00
+
+Biggest contribution : academic (31.44 points)
+Most points lost     : academic (8.56 of 40)
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A094 - Musa Hassan
+Rank 40 of 401 | Total score 79.11 / 100 | Status: TIE_AT_CUTOFF
+
+How the score was built:
+  academic            gpa = 3.91 (range 0-5)                      78.2% x 40 = 31.28
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 51 (range 0-200)            25.5% x 15 =  3.83
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 9 (range 0-10)            90.0% x 10 =  9.00
+
+Biggest contribution : academic (31.28 points)
+Most points lost     : community_service (11.17 of 15)
+Tie handling         : Unresolved tie: identical total and tie-breaker points as A401
+Decision needed      : tied at the cut-off - a committee must decide.
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
+
+----------------------------------------------------------------------
+
+Applicant A401 - Ifeoma Danjuma
+Rank 40 of 401 | Total score 79.11 / 100 | Status: TIE_AT_CUTOFF
+
+How the score was built:
+  academic            gpa = 3.91 (range 0-5)                      78.2% x 40 = 31.28
+  financial_need      household_income_band = low                100.0% x 25 = 25.00
+  community_service   service_hours = 51 (range 0-200)            25.5% x 15 =  3.83
+  essay               essay_score = 10 (range 0-10)              100.0% x 10 = 10.00
+  interview           interview_score = 9 (range 0-10)            90.0% x 10 =  9.00
+
+Biggest contribution : academic (31.28 points)
+Most points lost     : community_service (11.17 of 15)
+Tie handling         : Unresolved tie: identical total and tie-breaker points as A094
+Decision needed      : tied at the cut-off - a committee must decide.
+Not used in scoring  : zone, school_type, gender (only used in the fairness review)
