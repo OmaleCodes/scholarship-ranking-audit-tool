@@ -1,0 +1,36 @@
+Fairness review - Synthetic STEM Scholarship
+================================================
+These attributes were NOT used in scoring. They are only used here, after
+ranking, to check whether awards look very uneven between groups.
+
+A group is marked REVIEW when its award rate is below 80% of the
+overall award rate. This is a rule of thumb in the spirit of the 'four-fifths
+rule'. It compares with the overall rate (not the single best group) because
+comparing with the best of several small groups causes false alarms.
+
+Groups with fewer than 10 applicants, or that would expect fewer
+than 5 awards at the overall rate, are marked TOO_SMALL and
+are not judged: there are too few awards to tell a real gap from chance.
+
+REVIEW is a prompt for people to look closer. It is not proof of bias.
+
+zone
+  Group           Applicants  Awarded  Pending    Rate  Vs all  Result
+  North Central           78        6        0    7.7%    0.79  REVIEW
+  North East              59        1        2    1.7%    0.17  REVIEW
+  North West              69       15        0   21.7%    2.24  OK
+  South East              72        5        0    6.9%    0.71  REVIEW
+  South South             55        6        0   10.9%    1.12  OK
+  South West              68        6        0    8.8%    0.91  OK
+
+school_type
+  Group           Applicants  Awarded  Pending    Rate  Vs all  Result
+  Private                111        7        0    6.3%    0.65  REVIEW
+  Public                 290       32        2   11.0%    1.13  OK
+
+gender
+  Group           Applicants  Awarded  Pending    Rate  Vs all  Result
+  F                      191       16        0    8.4%    0.86  OK
+  M                      210       23        2   11.0%    1.13  OK
+
+Pending = tied at the cut-off, waiting for a committee decision.
