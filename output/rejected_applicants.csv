@@ -1,0 +1,6 @@
+row_number,reason,applicant_id,name,zone,school_type,gender,gpa,household_income_band,service_hours,essay_score,interview_score
+402,Duplicate applicant_id 'A010' (first seen on row 10),A010,Duplicate Entry,North East,Private,M,3.53,high,22,9,9
+403,gpa out of range 0-5: '6.2',A403,Chidi Peters,South East,Public,M,6.2,low,42,7,3
+404,Missing essay_score,A404,Musa Musa,South South,Public,F,4.59,low,164,,10
+405,household_income_band has unknown value: 'unknown',A405,Uche Adeyemi,South East,Private,F,3.57,unknown,190,3,3
+406,service_hours is not a number: 'many',A406,Uche Johnson,South South,Public,F,3.70,middle,many,10,8
